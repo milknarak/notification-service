@@ -1,0 +1,17 @@
+# Build output
+bin/
+obj/
+
+# SQLite database files (generated at runtime)
+*.db
+*.db-shm
+*.db-wal
+
+# Personal working notes — not published
+NOTES.md
+
+# IDE / OS
+.vs/
+.idea/
+*.user
+.DS_Store
